@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="278" viewBox="0 0 900 278" role="img" aria-label="0xFD Cyberdeck Telemetry Terminal">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="55%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#110c1e"/>
+    </linearGradient>
+    <linearGradient id="neonLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38d9f5"/>
+      <stop offset="62%" stop-color="#38d9f5" stop-opacity="0.7"/>
+      <stop offset="68%" stop-color="#e03aa8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#e03aa8"/>
+    </linearGradient>
+    <linearGradient id="chipGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38d9f5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#e03aa8" stop-opacity="0.14"/>
+    </linearGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#38d9f5" fill-opacity="0.035"/>
+    </pattern>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1c2a44" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', 'Consolas', 'Courier New', monospace; }
+    .hdr  { font-size: 11px; fill: #8da4c8; letter-spacing: 1.5px; }
+    .cmd  { font-size: 12.5px; fill: #38d9f5; font-weight: 700; }
+    .key  { font-size: 12px; fill: #e03aa8; font-weight: 700; }
+    .sep  { font-size: 12px; fill: #4a6085; }
+    .val  { font-size: 12px; fill: #e2eaf6; }
+    .dim  { font-size: 10.5px; fill: #6e86ad; }
+    .big  { font-size: 38px; fill: #e2eaf6; font-weight: 800; letter-spacing: 3px; }
+    .sub  { font-size: 10px; fill: #38d9f5; letter-spacing: 2px; font-weight: 700; }
+    .cn   { font-size: 11px; fill: #e03aa8; letter-spacing: 2px; font-weight: 700; }
+    @media (prefers-reduced-motion: no-preference) {
+      .blink { animation: blink 1.1s steps(2, start) infinite; }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+
+  <!-- Outer frame -->
+  <rect x="1" y="1" width="898" height="276" rx="8" fill="url(#bgGrad)" stroke="#1e2d4a" stroke-width="1.5"/>
+  <rect x="2" y="2" width="896" height="274" rx="7" fill="url(#grid)"/>
+  <rect x="2" y="2" width="896" height="274" rx="7" fill="url(#scanlines)"/>
+
+  <!-- Top neon accent bar -->
+  <rect x="16" y="1" width="868" height="2" fill="url(#neonLine)"/>
+
+  <!-- Corner HUD reticles -->
+  <path d="M 10 26 L 10 10 L 26 10" fill="none" stroke="#38d9f5" stroke-width="2"/>
+  <path d="M 874 10 L 890 10 L 890 26" fill="none" stroke="#e03aa8" stroke-width="2"/>
+  <path d="M 10 252 L 10 268 L 26 268" fill="none" stroke="#38d9f5" stroke-width="2"/>
+  <path d="M 874 268 L 890 268 L 890 252" fill="none" stroke="#e03aa8" stroke-width="2"/>
+
+  <!-- Title bar -->
+  <rect x="18" y="14" width="864" height="28" rx="4" fill="#0d1526" stroke="#1d2d4a" stroke-width="1"/>
+  <circle cx="34" cy="28" r="4.2" fill="#e03aa8"/>
+  <circle cx="49" cy="28" r="4.2" fill="#f5b838"/>
+  <circle cx="64" cy="28" r="4.2" fill="#38d9f5"/>
+  <text x="82" y="32" class="mono hdr">0xFD // CYBERDECK TELEMETRY :: /proc/0xfd/netrunner</text>
+  <circle cx="776" cy="28" r="4" fill="#39ff88" class="pulse"/>
+  <text x="787" y="32" class="mono" font-size="10.5" fill="#39ff88" font-weight="700">SIGNAL LOCK</text>
+
+  <!-- Left panel: Cyber Core Emblem -->
+  <rect x="24" y="54" width="234" height="202" rx="6" fill="#0a101d" stroke="#1e3154" stroke-width="1.2"/>
+  <!-- PCB decorative traces -->
+  <path d="M 24 92 L 46 92 L 56 102" fill="none" stroke="#38d9f5" stroke-width="1.2" stroke-opacity="0.7"/>
+  <path d="M 258 92 L 236 92 L 226 102" fill="none" stroke="#e03aa8" stroke-width="1.2" stroke-opacity="0.7"/>
+  <path d="M 24 218 L 52 218 L 62 208" fill="none" stroke="#e03aa8" stroke-width="1.2" stroke-opacity="0.6"/>
+  <path d="M 258 218 L 230 218 L 220 208" fill="none" stroke="#38d9f5" stroke-width="1.2" stroke-opacity="0.6"/>
+
+  <!-- Chip box -->
+  <rect x="54" y="76" width="174" height="106" rx="5" fill="url(#chipGlow)" stroke="#38d9f5" stroke-width="1.4"/>
+  <!-- Chip pins top/bottom -->
+  <g stroke="#38d9f5" stroke-width="1.6">
+    <line x1="78" y1="68" x2="78" y2="76"/><line x1="104" y1="68" x2="104" y2="76"/>
+    <line x1="130" y1="68" x2="130" y2="76"/><line x1="156" y1="68" x2="156" y2="76"/>
+    <line x1="182" y1="68" x2="182" y2="76"/><line x1="204" y1="68" x2="204" y2="76"/>
+  </g>
+  <g stroke="#e03aa8" stroke-width="1.6">
+    <line x1="78" y1="182" x2="78" y2="190"/><line x1="104" y1="182" x2="104" y2="190"/>
+    <line x1="130" y1="182" x2="130" y2="190"/><line x1="156" y1="182" x2="156" y2="190"/>
+    <line x1="182" y1="182" x2="182" y2="190"/><line x1="204" y1="182" x2="204" y2="190"/>
+  </g>
+
+  <text x="141" y="128" text-anchor="middle" class="mono big">0xFD</text>
+  <line x1="72" y1="140" x2="168" y2="140" stroke="#38d9f5" stroke-width="2"/>
+  <line x1="173" y1="140" x2="210" y2="140" stroke="#e03aa8" stroke-width="2"/>
+  <text x="141" y="160" text-anchor="middle" class="mono sub">RING 0 // EL2</text>
+  <text x="141" y="174" text-anchor="middle" class="mono dim">SNOW CRASH NODE</text>
+
+  <text x="141" y="214" text-anchor="middle" class="mono cn">[ 鬼 上 电 脑 ]</text>
+  <text x="141" y="232" text-anchor="middle" class="mono dim">GHOST IN THE HARDWARE</text>
+  <text x="141" y="246" text-anchor="middle" class="mono dim">LOC :: BLACKHOLE // 2018-NOW</text>
+
+  <!-- Right panel: Terminal Telemetry Output -->
+  <rect x="272" y="54" width="604" height="202" rx="6" fill="#0a101d" stroke="#1e3154" stroke-width="1.2"/>
+  <text x="290" y="77" class="mono cmd">root@0xfd:~#</text>
+  <text x="387" y="77" class="mono val">cat /proc/0xfd/profile --verbose</text>
+  <rect x="615" y="66" width="7.5" height="13" fill="#e03aa8" class="blink"/>
+  <line x1="288" y1="86" x2="860" y2="86" stroke="#1b2b48" stroke-width="1"/>
+
+  <g class="mono">
+    <text x="290" y="106" class="key">HANDLE</text><text x="364" y="106" class="sep">::</text>
+    <text x="386" y="106" class="val">0xFD (FDlucifer) — Reverse Engineer &amp; Kernel Tinkerer</text>
+
+    <text x="290" y="126" class="key">MANTRA</text><text x="364" y="126" class="sep">::</text>
+    <text x="386" y="126" class="val">Control every byte of hardware, like a ghost in the machine</text>
+
+    <text x="290" y="146" class="key">TARGETS</text><text x="364" y="146" class="sep">::</text>
+    <text x="386" y="146" class="val">Windows · Linux · macOS · Android Kernels &amp; Hypervisors</text>
+
+    <text x="290" y="166" class="key">CRAFT</text><text x="364" y="166" class="sep">::</text>
+    <text x="386" y="166" class="val">0-Day Research · Pwn · Reversing · Deobfuscation · EDR/Malware</text>
+
+    <text x="290" y="186" class="key">SILICON</text><text x="364" y="186" class="sep">::</text>
+    <text x="386" y="186" class="val">x86_64 · ARM64 (GIC/SMMU/pKVM) · PCIe/DMA · EVM Bytecode</text>
+
+    <text x="290" y="206" class="key">STACK</text><text x="364" y="206" class="sep">::</text>
+    <text x="386" y="206" class="val">C · C++ · Go · Python · Rust · Java · Kotlin · ASM</text>
+
+    <text x="290" y="226" class="key">ARENA</text><text x="364" y="226" class="sep">::</text>
+    <text x="386" y="226" class="val">CTF Addict · Hack The Box Guru · TryHackMe · Codeforces · AoC</text>
+
+    <text x="290" y="246" class="key">OFF-GRID</text><text x="364" y="246" class="sep">::</text>
+    <text x="386" y="246" class="val">Nintendo Switch · Retro Pixel Art · Neon Cyberpunk Worlds</text>
+  </g>
+</svg>

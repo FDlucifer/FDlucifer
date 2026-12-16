@@ -1,78 +1,115 @@
+<div align="center">
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-header.png">
   <img src="./assets/neon-header.gif" alt="0xFD (FDlucifer): reverse engineering, low-level systems, security, and code" width="900">
 </picture>
 
-[Static banner](./assets/neon-header.png)
+<br/>
 
-### Hi Bros, nice to meet you, let's coding with fun and precision...👋
+[![Blog](https://img.shields.io/badge/NETLOG-fdlucifer.github.io-090d16?style=for-the-badge&logo=ghost&logoColor=38d9f5&labelColor=131c31)](https://fdlucifer.github.io/)
+[![Vault](https://img.shields.io/badge/VAULT-lowlevel--reverse--sources-090d16?style=for-the-badge&logo=bookstack&logoColor=e03aa8&labelColor=131c31)](https://github.com/FDlucifer/lowlevel-reverse-sources)
+[![X](https://img.shields.io/badge/X-@fdlucifer11-090d16?style=for-the-badge&logo=x&logoColor=38d9f5&labelColor=131c31)](https://x.com/fdlucifer11)
+[![Steam](https://img.shields.io/badge/STEAM-fdlucifer-090d16?style=for-the-badge&logo=steam&logoColor=e2eaf6&labelColor=131c31)](https://steamcommunity.com/id/fdlucifer)
 
-<!--
-**FDlucifer/FDlucifer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+[`01 // SIGNAL`](#signal) &nbsp;·&nbsp; [`02 // ARSENAL`](#arsenal) &nbsp;·&nbsp; [`03 // DEPLOYMENTS`](#deployments) &nbsp;·&nbsp; [`04 // ARCHIVES & UPLINKS`](#archives)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
 
-- 🔭 Now focusing on win/lin/mac os kernel sec & low level langudage & algorithms ...
-- 🌱 Now skilling with python & golang & java & arm & x86 & c ...
-- ⚡ Fun interest: playing switch and old pixel games ...
-- 🤔 special skills:
+<img src="./assets/cyber-terminal.svg" alt="0xFD Cyberdeck Telemetry Terminal" width="900">
 
+</div>
 
-- 1. 0-day reasearch
-- 2. low level things
-- 3. now focus on pwn && reversing will dig into the deepest
-- 4. also like to play codewars && leetcode && adventure of code && codeforce challenges
-- 5. 1000000000000% CTF addict
-- 6. hackthebox guru expert also play tryhackme and other ctf online platforms
-- 7. my goal is control every bytes of a hardware, like a goast in the computer [鬼上电脑] :>>>>>
+<br/>
 
-[![](https://img.shields.io/badge/OS-kali%20Linux-33aadd?style=flat-square&logo=kali-linux&logoColor=ffffff)](https://simpleicons.org/icons/kalilinux.svg)
-[![](https://img.shields.io/badge/iOS-iphone11-292e33?style=flat-square&logo=apple&logoColor=ffffff)](https://simpleicons.org/icons/ios.svg)
-[![](https://img.shields.io/badge/golang-292e33?style=flat-square&logo=go&logoColor=ffffff)](https://simpleicons.org/icons/go.svg)
-![](https://img.shields.io/badge/-Nintendo%20Switch-e60012?style=flat-square&logo=nintendo%20switch&logoColor=ffffff)
-[![](https://img.shields.io/badge/Steam-171a21?style=flat-square&logo=steam&logoColor=ffffff)](https://steamcommunity.com/id/fdlucifer)
-![](https://visitor-badge.glitch.me/badge?page_id=FDlucifer.readme)
+<div align="center">
+  <img src="./assets/cyber-divider.svg" alt="" width="900">
+</div>
 
-
----
-
-[Current focus](#current-focus) · [Projects & archives](#projects-and-archives)
-
-<a id="current-focus"></a>
+<a id="signal"></a>
 
 ## `01` // CURRENT SIGNAL
 
-**Reverse engineer. Systems tinkerer. Pixel-game fan.**
+> **`0xFD` — Reverse engineer, kernel-level tinkerer, lifelong CTF addict, retro pixel-art wanderer.**  
+> *My goal is simple: understand and control every byte on the silicon — like a ghost in the hardware (`[鬼上电脑]`).*
 
-I like working from the bytes up: start with a binary or a trace, follow what the machine is actually doing, and turn the interesting parts into notes or small tools. My workbench spans **Windows, Linux, and macOS**, with **ARM and x86** on the architecture side and **Python, Go, and C** for experiments.
+I work **from the bytes up**: start with a raw binary, crash dump, or execution trace, peel back what the hardware and OS kernel are *actually* doing, and crystallize the findings into research notes, PoCs, or sharp offensive/defensive tools.
 
-- **Systems & binaries:** kernel internals, memory behavior, disassembly, and debugging.
-- **Security research:** binary analysis and CTFs, with an interest in writing down what a trace proves and what it doesn't.
-- **Exploring next:** Ethereum execution and blockchain development, from bytecode and transaction traces to contract testing.
-- **Off the bench:** retro pixel games and neon-lit cyberpunk worlds.
+| Vector | Active Research & Focus |
+| :--- | :--- |
+| **`RING 0 / EL2` · Kernel & Virtualization** | Windows / Linux / macOS / Android kernel internals, heap & pool exploitation, Cross-Cache / Page Spray, KVM / pKVM, SMMU & hardware/PCIe boundaries. |
+| **`0xDEADBEEF` · Reversing & 0-Day Craft** | Binary analysis, disassembly, custom debuggers, code virtualization & deobfuscation, EDR telemetry & memory forensics. |
+| **`HTB GURU` · CTF & Algorithmic Combat** | Competing across CTFs, Hack The Box (Guru), TryHackMe, Codeforces, LeetCode & Advent of Code — sharp math meets sharp exploitation. |
+| **`EVM & PIXEL` · Next Vector / Off-Grid** | Exploring Ethereum execution, EVM bytecode/transaction traces & ZK circuits; recharging on Nintendo Switch, retro pixel games & neon cyberpunk worlds. |
 
-<a id="projects-and-archives"></a>
+<div align="center">
+  <img src="./assets/cyber-divider.svg" alt="" width="900">
+</div>
 
-## `02` // SELECTED WORK & LEARNING ARCHIVES
+<a id="arsenal"></a>
 
-### Projects
+## `02` // CYBERDECK ARSENAL
 
-- **[Technical blog source](https://github.com/FDlucifer/FDlucifer.github.io)** · Notes on reverse engineering, binary security, and CTF write-ups.
-- **[goendecoder](https://github.com/FDlucifer/goendecoder)** · Go experiments in encoding, decoding, and CTF-oriented cryptography.
+| Layer | Stack & Tooling |
+| :--- | :--- |
+| **Target Platforms** | ![Windows](https://img.shields.io/badge/WIN-Windows_NT-131c31?style=flat-square&labelColor=090d16) ![Linux](https://img.shields.io/badge/Linux-131c31?style=flat-square&logo=linux&logoColor=38d9f5) ![Kali](https://img.shields.io/badge/Kali_Linux-131c31?style=flat-square&logo=kalilinux&logoColor=38d9f5) ![macOS](https://img.shields.io/badge/macOS_%2F_iOS-131c31?style=flat-square&logo=apple&logoColor=e2eaf6) ![Android](https://img.shields.io/badge/Android_AOSP-131c31?style=flat-square&logo=android&logoColor=39ff88) |
+| **Architectures** | ![x86_64](https://img.shields.io/badge/ISA-x86__64-131c31?style=flat-square&labelColor=090d16) ![ARM64](https://img.shields.io/badge/ARM64_%2F_AArch64-131c31?style=flat-square&logo=arm&logoColor=38d9f5) ![EVM](https://img.shields.io/badge/EVM_Bytecode-131c31?style=flat-square&logo=ethereum&logoColor=e03aa8) |
+| **Languages** | ![C](https://img.shields.io/badge/C-131c31?style=flat-square&logo=c&logoColor=38d9f5) ![C++](https://img.shields.io/badge/C++-131c31?style=flat-square&logo=cplusplus&logoColor=38d9f5) ![Go](https://img.shields.io/badge/Go-131c31?style=flat-square&logo=go&logoColor=38d9f5) ![Python](https://img.shields.io/badge/Python-131c31?style=flat-square&logo=python&logoColor=f5b838) ![Rust](https://img.shields.io/badge/Rust-131c31?style=flat-square&logo=rust&logoColor=e03aa8) ![Kotlin](https://img.shields.io/badge/Kotlin-131c31?style=flat-square&logo=kotlin&logoColor=e03aa8) ![Java](https://img.shields.io/badge/Java-131c31?style=flat-square&logo=openjdk&logoColor=e2eaf6) |
+| **Core Disciplines** | `0-Day Research` · `Pwn & Exploit Dev` · `Reverse Engineering` · `Deobfuscation` · `Hypervisors` · `EDR & Malware Analysis` |
+| **Off-Grid Gear** | ![Nintendo Switch](https://img.shields.io/badge/CONSOLE-Nintendo_Switch-131c31?style=flat-square&labelColor=e60012) ![Steam](https://img.shields.io/badge/Steam-131c31?style=flat-square&logo=steam&logoColor=e2eaf6) ![Pixel Art](https://img.shields.io/badge/Retro_Pixel_Games-131c31?style=flat-square&logo=atari&logoColor=e03aa8) |
 
-### Learning archives
+<div align="center">
+  <img src="./assets/cyber-divider.svg" alt="" width="900">
+</div>
 
-- **[Python / C / C++ practice](https://github.com/FDlucifer/python-climb-learning-tutorial)** · Learning exercises, including practice based on NeuralNine tutorials.
-- **[Algorithm notebook](https://github.com/FDlucifer/python300-arithmetic)** · Python algorithm exercises collected for practice and review.
+<a id="deployments"></a>
 
-<sub>0xFD // LOW-LEVEL SYSTEMS · REVERSE ENGINEERING · PIXEL ART</sub>
+## `03` // FEATURED DEPLOYMENTS
+
+| Module | Stack | Brief |
+| :--- | :---: | :--- |
+| **[`lowlevel-reverse-sources`](https://github.com/FDlucifer/lowlevel-reverse-sources)** | `Vault` | Curated 234-resource library of OS kernel internals/exploitation, reverse engineering, virtualization, hardware/ARM/PCIe & malware/EDR books and papers. |
+| **[`Proxy-Attackchain`](https://github.com/FDlucifer/Proxy-Attackchain)** | `Security` | Exchange Server vulnerability chain compendium — ProxyLogon, ProxyShell, ProxyOracle, ProxyToken & historical exploit chains. |
+| **[`droidNeoread`](https://github.com/FDlucifer/droidNeoread)** | `Kotlin` | Local-first cyberpunk Android book & paper reader (PDF/EPUB/MOBI/MD/TXT) with 3-channel AI, NeoVim commands & KernelSU 8-bit hardware telemetry. |
+| **[`FDlucifer.github.io`](https://github.com/FDlucifer/FDlucifer.github.io)** | `Blog` | Personal technical netlog — reverse engineering deep-dives, binary security notes & CTF write-ups. |
+| **[`goendecoder`](https://github.com/FDlucifer/goendecoder)** | `Go` | Fast Go CTF cryptography & encoding/decoding toolkit supporting 65+ codecs and extensible cipher pipelines. |
+| **[`goportscan`](https://github.com/FDlucifer/goportscan)** | `Go` | Multi-core concurrent TCP port scanner written in Go for high-throughput batch target sweeps. |
+| **[`offensive-go-python-rust`](https://github.com/FDlucifer/offensive-go-python-rust)** | `Go / Py / Rust` | Offensive security scripts, prototypes & algorithm implementations across Go, Python and Rust. |
+| **[`WinOptToolkit`](https://github.com/FDlucifer/WinOptToolkit)** | `PowerShell` | Zero-dependency Windows 10/11 hardware-adaptive performance tuning & safe cleanup toolkit with rollback. |
+
+<div align="center">
+  <img src="./assets/cyber-divider.svg" alt="" width="900">
+</div>
+
+<a id="archives"></a>
+
+## `04` // ARCHIVES & UPLINKS
+
+<details>
+<summary><b><code>[+] EXPAND // LEARNING ARCHIVES &amp; EXPLOIT LABS</code></b></summary>
+<br/>
+
+- **[`Pwnkit-go`](https://github.com/FDlucifer/Pwnkit-go)** — Go exploit implementation for `CVE-2021-4034` (PwnKit) with extended features.
+- **[`python-climb-learning-tutorial`](https://github.com/FDlucifer/python-climb-learning-tutorial)** — Python / C / C++ hands-on systems & security coding exercises.
+- **[`python300-arithmetic`](https://github.com/FDlucifer/python300-arithmetic)** — 300 Python algorithm & competitive programming exercises for review.
+- **[`CTFBackup`](https://github.com/FDlucifer/CTFBackup)** — Archived CTF challenge binaries & attachments.
+
+</details>
+
+<br/>
+
+```text
+> TRANSMISSION CHANNELS
+  ├── NETLOG  :: https://fdlucifer.github.io/
+  ├── VAULT   :: https://github.com/FDlucifer/lowlevel-reverse-sources
+  ├── X.COM   :: https://x.com/fdlucifer11
+  └── STEAM   :: https://steamcommunity.com/id/fdlucifer
+```
+
+<br/>
+
+<div align="center">
+  <img src="./assets/cyber-footer.svg" alt="EOF // 0xFD — Control every byte of hardware, ghost in the machine" width="900">
+</div>

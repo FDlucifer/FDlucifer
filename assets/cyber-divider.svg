@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="20" viewBox="0 0 900 20" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="divGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0">
+      <stop offset="0%" stop-color="#38d9f5" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#38d9f5" stop-opacity="0.85"/>
+      <stop offset="48%" stop-color="#38d9f5" stop-opacity="1"/>
+      <stop offset="52%" stop-color="#e03aa8" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#e03aa8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#e03aa8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="10" x2="395" y2="10" stroke="url(#divGrad)" stroke-width="1.5"/>
+  <line x1="505" y1="10" x2="900" y2="10" stroke="url(#divGrad)" stroke-width="1.5"/>
+  <polygon points="402,10 410,5 418,10 410,15" fill="none" stroke="#38d9f5" stroke-width="1.2"/>
+  <text x="450" y="13.5" text-anchor="middle" font-family="'Cascadia Mono','Consolas',monospace" font-size="10" fill="#8da4c8" letter-spacing="2">0xFD</text>
+  <polygon points="482,10 490,5 498,10 490,15" fill="none" stroke="#e03aa8" stroke-width="1.2"/>
+</svg>
