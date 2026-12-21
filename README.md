@@ -1,10 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-header.png">
-  <img src="./assets/neon-header.gif" alt="0xFD (FDlucifer): reverse engineering, low-level systems, security, and code" width="900">
-</picture>
-
 <br/>
 
 [![Blog](https://img.shields.io/badge/NETLOG-fdlucifer.github.io-090d16?style=for-the-badge&logo=ghost&logoColor=38d9f5&labelColor=131c31)](https://fdlucifer.github.io/)
